@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap');
+
+/* Font Classes */
+.font-orbitron {
+  font-family: 'Orbitron', monospace;
+}
+
+/* Custom Animations */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out;
+}
+
+/* Glow Effects */
+.glow-text {
+  text-shadow: 0 0 20px rgba(0, 255, 135, 0.3);
+}
+
+.glow-button {
+  box-shadow: 0 0 20px rgba(0, 255, 135, 0.3);
+}
+
+.glow-button-large {
+  box-shadow: 
+    0 0 30px rgba(0, 255, 135, 0.4),
+    0 0 60px rgba(0, 255, 135, 0.2);
+}
+
+.glow-border {
+  box-shadow: 
+    0 0 20px rgba(0, 255, 135, 0.2),
+    inset 0 0 20px rgba(0, 255, 135, 0.1);
+}
+
+.glow-box {
+  box-shadow: 
+    0 0 25px rgba(0, 255, 135, 0.2),
+    inset 0 0 25px rgba(0, 255, 135, 0.1);
+}
+
+.glow-line {
+  box-shadow: 0 0 10px rgba(0, 255, 135, 0.5);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Utility Classes */
+.animation-delay-1000 {
+  animation-delay: 1s;
+}
+
+/* Background Patterns */
+.bg-grid-pattern {
+  background-image: 
+    linear-gradient(rgba(0, 255, 135, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 255, 135, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Hover States */
+.hover-glow:hover {
+  box-shadow: 0 0 25px rgba(0, 255, 135, 0.3);
+}
+
+/* Responsive Text Shadows */
+@media (max-width: 768px) {
+  .glow-text {
+    text-shadow: 0 0 15px rgba(0, 255, 135, 0.3);
+  }
+}
+
+/* Selection Styling */
+::selection {
+  background-color: rgba(0, 255, 135, 0.2);
+  color: #00FF87;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #00FF87, #00cc6a);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #00cc6a, #00995c);
+}
